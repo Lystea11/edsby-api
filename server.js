@@ -26,25 +26,25 @@ const cache = {};
 
 const CLASS_CONFIG = {
   "DATA_SCIENCE": {
-    url: "https://asij.edsby.com/core/node.json/5168422/9831947/5168422?xds=MyWorkAssessmentPane&unit=all&student=2604538&model=4390734"
+    url: "https://asij.edsby.com/core/node.json/5168422?xds=MyWorkStudent&student=2604538"
   },
   "DEEP_LEARNING": {
-    url: "https://asij.edsby.com/core/node.json/5167963/9999551/5167963?xds=MyWorkAssessmentPane&unit=all&student=2604538&model=4867542"
+    url: "https://asij.edsby.com/core/node.json/5167963?xds=MyWorkStudent&student=2604538"
   },
   "AP_CSA": {
-    url: "https://asij.edsby.com/core/node.json/5167579/9830621/5167579?xds=MyWorkAssessmentPane&unit=all&student=2604538&model=3412805"
+    url: "https://asij.edsby.com/core/node.json/5167579?xds=MyWorkStudent&student=2604538"
   },
   "PHYSICS": {
-    url: "https://asij.edsby.com/core/node.json/5167510/9830392/5167510?xds=MyWorkAssessmentPane&unit=all&student=2604538&model=1837778"
+    url: "https://asij.edsby.com/core/node.json/5167510?xds=MyWorkStudent&student=2604538"
   },
   "ALGEBRA_2": {
-    url: "https://asij.edsby.com/core/node.json/5167320/9829915/5167320?xds=MyWorkAssessmentPane&unit=all&student=2604538&model=1837777"
+    url: "https://asij.edsby.com/core/node.json/5167320?xds=MyWorkStudent&student=2604538"
   },
   "APUSH": {
-    url: "https://asij.edsby.com/core/node.json/5167181/9829668/5167181?xds=MyWorkAssessmentPane&unit=all&student=2604538&model=1837815"
+    url: "https://asij.edsby.com/core/node.json/5167181?xds=MyWorkStudent&student=2604538"
   },
   "AP_LANG": {
-    url: "https://asij.edsby.com/core/node.json/5167058/9829366/5167058?xds=MyWorkAssessmentPane&unit=all&student=2604538&model=1837810"
+    url: "https://asij.edsby.com/core/node.json/5167058?xds=MyWorkStudent&student=2604538"
   }
 };
 
