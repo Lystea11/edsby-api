@@ -1,0 +1,14 @@
+{
+  "name": "edsby-api",
+  "version": "1.0.0",
+  "description": "Simple API for storing Edsby session cookies in memory and returning class data",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
